@@ -11,11 +11,15 @@ This repository contains the code used to develop our AI-driven tool for predict
 
 **How to use**
 1. Download scripts and data:
+
    here
-2. Install dependencies:
+3. Install dependencies:
+
    R (version 4.0+)
+
    R packages: caret, stringr, pROC, etc. (see requirements.txt)
-3. Run the pipeline:
+5. Run the pipeline:
+
    Adjust file paths and parameters in the scripts, then execute the scripts in the following order: 1) create_diagnosis_file.R, 2)          create_exclusion_file.R, 3) create_tables.R, 4) train_models.R, 5) compute_ASrisk.R.
 
 **Citation**
