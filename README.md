@@ -12,13 +12,15 @@ This repository contains the codes needed to develop artificial intelligence mod
 **How to use**
 1. Download scripts and data:
 
-   here
-3. Install dependencies:
+   https://doi.org/10.5281/zenodo.14941609
+   
+2. Install dependencies:
 
    R (version 4.0+)
 
    R packages: caret, stringr, pROC, etc. (see requirements.txt)
-5. Run the pipeline:
+
+3. Run the pipeline:
 
    Adjust file paths and parameters in the scripts, then execute the scripts in the following order: 1) create_diagnosis_file.R, 2)          create_exclusion_file.R, 3) create_tables.R, 4) train_models.R, 5) compute_ASrisk.R.
 
