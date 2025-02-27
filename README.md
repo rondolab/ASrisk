@@ -2,7 +2,7 @@
 
 **Overview**
 
-This repository contains the code used to develop our AI-driven tool for predicting aortic stenosis (AS) three years in advance using routine medical records. The code supports data preprocessing, model training, and validation, as described in our manuscript (attached in this repository). The ultimate goal is to facilitate early detection of AS within a general population by leveraging basic clinical measurements (e.g., serum biomarkers, blood pressure) that are commonly available in electronic health records (EHRs).
+This repository contains the codes needed to develop artificial intelligence models for three-year prediction of aortic stenosis using routine medical records. The code supports data preprocessing, model training, validation, and calculation of ASrisk in healthcare systems using the OMOP Common Data Model. The goal of this repository is to facilitate internal development and implementation of ASrisk. Importantly, healthcare systems need to calibrate ASrisk to their target population for deployment, as described in our manuscript (see Citation).
 
 **What you’ll find**
 1. Preprocessing scripts: Functions to clean, impute, and transform lab measurements and vital signs from raw EHR data.
